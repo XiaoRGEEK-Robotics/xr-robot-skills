@@ -1,0 +1,25 @@
+{
+  "simulation": true,
+  "before": {
+    "device_id": "demo-a",
+    "binding_id": "assistant-1",
+    "api_version": "1.0",
+    "capabilities_revision": 1,
+    "skills_revision": 1,
+    "permissions_revision": 1,
+    "capabilities": {"device.status@1": true, "motion.walk@1": true},
+    "skills": {"gesture.bow@1": true},
+    "allowed": ["device.status@1", "motion.walk@1", "gesture.bow@1"]
+  },
+  "reconnected": {
+    "device_id": "demo-a",
+    "binding_id": "assistant-1",
+    "api_version": "1.0",
+    "capabilities_revision": 2,
+    "skills_revision": 2,
+    "permissions_revision": 2,
+    "capabilities": {"device.status@1": true, "motion.walk@1": true, "speech.play@1": false},
+    "skills": {"gesture.dance@1": true},
+    "allowed": ["device.status@1", "speech.play@1"]
+  }
+}

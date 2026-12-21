@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "skills": [
+    {
+      "name": "xiaorgeek-robot",
+      "version": "0.1.0",
+      "entry": "skills/xiaorgeek-robot/SKILL.md",
+      "sha256": {
+        "skills/xiaorgeek-robot/SKILL.md": "c49dfc8a64623e130d68029f572b03cfa2e3a273409797772e5fca03592af512",
+        "skills/xiaorgeek-robot/agents/openai.yaml": "6c8db463effbfd307f2926e9c7a1f6f9e34ef270855032e4c9e74a6e4f69ae4a",
+        "skills/xiaorgeek-robot/references/reconnect.json": "f2559f82a2f9a54d978fed10faf00c706e9b7c6fd791adc46155f81302d69f87"
+      }
+    }
+  ]
+}

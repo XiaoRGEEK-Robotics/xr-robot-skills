@@ -1,0 +1,4 @@
+interface:
+  display_name: "小 R 科技 · 机器人接入"
+  short_description: "引导小 R 科技机器人配网、核对设备身份并更新获授权的能力"
+  default_prompt: "使用 $xiaorgeek-robot 帮我接入小 R 科技的 DUCK，先确认能用哪些本地工具，不启动动作。"
