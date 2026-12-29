@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "algorithm": "duck-design-es-v1",
+  "seed": 8,
+  "rounds": 4,
+  "plan": {
+    "horns": true,
+    "mode": "solo",
+    "joints": [
+      34
+    ],
+    "pose": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "inputs": [
+      "stage",
+      "stageS",
+      "q34",
+      "dq34",
+      "a34"
+    ],
+    "steps": [
+      {
+        "name": "张嘴",
+        "pass": [
+          {
+            "signal": "q34",
+            "op": "gte",
+            "value": 0.139626
+          }
+        ],
+        "fail": [],
+        "hold": 0.1,
+        "timeout": 1.5
+      },
+      {
+        "name": "合嘴",
+        "pass": [
+          {
+            "signal": "q34",
+            "op": "lte",
+            "value": 0.034907
+          }
+        ],
+        "fail": [],
+        "hold": 0.1,
+        "timeout": 1.5
+      },
+      {
+        "name": "站稳",
+        "pass": [
+          {
+            "signal": "stable",
+            "op": "gte",
+            "value": 1
+          },
+          {
+            "signal": "q34",
+            "op": "lte",
+            "value": 0.034907
+          }
+        ],
+        "hold": 1,
+        "timeout": 3,
+        "fail": [
+          {
+            "signal": "tiltDeg",
+            "op": "gte",
+            "value": 50
+          },
+          {
+            "signal": "shellN",
+            "op": "gte",
+            "value": 1
+          }
+        ]
+      }
+    ]
+  },
+  "rewards": [
+    [
+      {
+        "signal": "q34",
+        "op": "gte",
+        "value": 0.139626,
+        "weight": 4,
+        "scale": 0.14
+      }
+    ],
+    [
+      {
+        "signal": "q34",
+        "op": "lte",
+        "value": 0.034907,
+        "weight": 2,
+        "scale": 0.3
+      }
+    ],
+    [
+      {
+        "signal": "tiltDeg",
+        "op": "lte",
+        "value": 0,
+        "weight": 2,
+        "scale": 20
+      },
+      {
+        "signal": "minFootN",
+        "op": "gte",
+        "value": 1,
+        "weight": 1,
+        "scale": 1
+      },
+      {
+        "signal": "spinRad",
+        "op": "lte",
+        "value": 0,
+        "weight": 1,
+        "scale": 2
+      },
+      {
+        "signal": "q34",
+        "op": "lte",
+        "value": 0.034907,
+        "weight": 2,
+        "scale": 0.3
+      }
+    ]
+  ]
+}

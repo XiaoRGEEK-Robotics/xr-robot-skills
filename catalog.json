@@ -2,6 +2,19 @@
   "schema_version": 1,
   "skills": [
     {
+      "name": "xiaorgeek-rl",
+      "version": "0.1.0",
+      "entry": "skills/xiaorgeek-rl/SKILL.md",
+      "sha256": {
+        "skills/xiaorgeek-rl/SKILL.md": "93e2dd2d75e610ec970eb0223aea1d6153d9bc7069a24b314a401fa88891afb7",
+        "skills/xiaorgeek-rl/agents/openai.yaml": "2ef6c5fa3b47fd1696e074fc114f92c835d10fa162d006b5776311f826163687",
+        "skills/xiaorgeek-rl/examples/duck-beak-weight-4.json": "05f272bdcde55509e18f3b7530875bfb44bb035bfd6cc6aa0f0d760f4ae5491c",
+        "skills/xiaorgeek-rl/references/connection.md": "8c92ed0b6d9cbf1985747b04c5240987798693b5937340070d412c9df6519a04",
+        "skills/xiaorgeek-rl/references/duck-gen3.md": "0331106c04c4d5587c2a6e9e4c6151a2c6ddeb524980a8a3be493fc07dd053b3",
+        "skills/xiaorgeek-rl/references/tools.md": "337d287bccbc12b300a41dd49c53469991d84c2efb8d41373f92cf1d39cd3eda"
+      }
+    },
+    {
       "name": "xiaorgeek-robot",
       "version": "0.1.0",
       "entry": "skills/xiaorgeek-robot/SKILL.md",

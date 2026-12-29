@@ -1,0 +1,4 @@
+interface:
+  display_name: "小 R 科技 · XiaoRGEEK RL"
+  short_description: "修改小鸭子训练配方，在 RL 核对 AI 建议并进行本机仿真试跑"
+  default_prompt: "使用 $xiaorgeek-rl 解释双角款鸭嘴开合的奖励设计，先检查配方，暂不提交建议或运行。"

@@ -1,14 +1,24 @@
 # 小 R 科技 · XiaoRGEEK Robotics
 
-**XiaoRGEEK RL · 机器人接入指南**
+用 AI 修改小鸭子的训练奖励，或在换网后重新找到机器人。按要做的事情选择技能。
 
-这里收录供 AI 助手使用的接入指南。首个技能以 DUCK 小鸭子为例，帮助用户处理首次配网、局域网重连和设备能力变化。
+| 我想做什么 | 从这里开始 | 需要小鸭子开机吗？ |
+| --- | --- | --- |
+| 让 AI 帮忙改训练配方，在电脑上试跑 | [RL 快速入门](docs/quickstart.md) · [xiaorgeek-rl](skills/xiaorgeek-rl/SKILL.md) | 不需要，准备好本机仿真资源即可 |
+| 配网、重连、确认设备能力和授权 | [xiaorgeek-robot](skills/xiaorgeek-robot/SKILL.md) | 离线练习可关机，连接设备时需开机 |
 
-| 技能 | 适用场景 | 运行条件 |
-|---|---|---|
-| [xiaorgeek-robot](skills/xiaorgeek-robot/SKILL.md) | 识别同名设备、引导 BLE 配网、检查授权、查询任务结果 | 阅读与离线练习无需硬件。操作真机依赖兼容的本地客户端、设备支持和用户授权 |
+## 先让 AI 帮你改一次奖励
 
-## 先试一次离线练习
+已有 XiaoRGEEK RL 1.2.4 的 DUCK GEN3 双角款用户，打开「RL 训练台 → 自定义动作 → 鸭嘴开合」。这次把第一阶段张嘴的奖励权重从 2 调到 4，保留原有的角度和时间要求。
+
+- **普通聊天助手**　从编辑页导出配方，交给 AI 修改，回到原编辑页导入、比较并试跑。[复制文件提示词](docs/quickstart.md)
+- **本机 AI 客户端**　从本仓库安装完整的 [skills/xiaorgeek-rl](skills/xiaorgeek-rl) 目录，再连接 RL 内置的 MCP 服务。AI 可以把建议送回工作台，由你选择是否应用。[安装、连接与排错](docs/ai-guide.md)
+
+> 请从 https://github.com/XiaoRGEEK-Robotics/xr-robot-skills 安装 skills/xiaorgeek-rl，指导我连接本机的 RL。先解释鸭嘴开合模板的奖励规则，不启动训练或操作设备。
+
+连接配置仅保存在自己的电脑上，不要将令牌或连接文件发给 AI。技能提供操作指引，RL 桌面程序及仿真资源需要另外准备。
+
+## 机器人接入 · 离线练习
 
 将 [技能目录](skills/xiaorgeek-robot) 整体交给支持 [Agent Skills](https://agentskills.io/specification) 的客户端，保留目录内的相对路径。也可以直接打开 [示例数据](skills/xiaorgeek-robot/references/reconnect.json)，对照指南阅读。
 
